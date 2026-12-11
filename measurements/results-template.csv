@@ -1,0 +1,1 @@
+tested_at_iso8601,city,isp,access_type,os_version,client_version,protocol,route_mode,provider,plan,node_region,test_target,test_direction,sample_count,success_count,icmp_rtt_ms_median,icmp_loss_percent,request_total_ms_median,request_total_ms_p95,download_mbps,upload_mbps,session_minutes,disconnect_count,recovery_seconds,feature_tested,outcome,notes
